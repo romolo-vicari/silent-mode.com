@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Noise control for inverters, taking derating into account | Silent Mode</title>
+<meta name="description" content="Thermal and acoustic basics, typical problems and solutions – and the role HSA3 plays.">
+<link rel="canonical" href="https://silent-mode.com/en/wechselrichter-derating-grundlagen.html">
+<link rel="alternate" hreflang="de" href="https://silent-mode.com/de/wechselrichter-derating-grundlagen.html">
+<link rel="alternate" hreflang="en" href="https://silent-mode.com/en/wechselrichter-derating-grundlagen.html">
+<link rel="alternate" hreflang="fr" href="https://silent-mode.com/fr/wechselrichter-derating-grundlagen.html">
+<link rel="alternate" hreflang="it" href="https://silent-mode.com/it/wechselrichter-derating-grundlagen.html">
+<link rel="alternate" hreflang="es" href="https://silent-mode.com/es/wechselrichter-derating-grundlagen.html">
+<link rel="alternate" hreflang="x-default" href="https://silent-mode.com/">
+<meta property="og:title" content="Noise control for inverters, taking derating into account | Silent Mode">
+<meta property="og:description" content="Thermal and acoustic basics, typical problems and solutions – and the role HSA3 plays.">
+<meta property="og:type" content="article">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="brandbar"><div class="wrap"><a href="../index.html"><span aria-hidden="true">←</span> Silent Engineering · All brands</a></div></div>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="index.html" aria-label="Silent Mode – home"><svg width="40" height="40" viewBox="0 0 48 48" aria-hidden="true"><rect x="3" y="3" width="42" height="42" rx="10" fill="none" stroke="#1D2024" stroke-width="3.5"/><path d="M10 24 Q13 9 16 24 Q19 37 22 24 Q24.5 16 27 24 Q29 30 31 24 L38 24" fill="none" stroke="#C1121F" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><span class="brand-name">SILENT <b>MODE</b></span><span class="brand-sub">by Silent Engineering · Absora Technology</span></span></a>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav class="nav" id="nav" aria-label="Main navigation"><a href="index.html#loesungen">Solutions</a><a href="technologie.html">Technology</a><a href="projekte.html">Projects</a><a href="wissen.html" aria-current="page">Knowledge</a><a href="ueber-uns.html">About</a><a href="kontakt.html">Contact</a><a class="btn btn-primary" href="https://forcotech.com/konfigurator/en/">Start configurator</a><div class="lang" aria-label="Language"><a href="../de/wechselrichter-derating-grundlagen.html" hreflang="de" lang="de">DE</a><span>EN</span><a href="../fr/wechselrichter-derating-grundlagen.html" hreflang="fr" lang="fr">FR</a><a href="../it/wechselrichter-derating-grundlagen.html" hreflang="it" lang="it">IT</a><a href="../es/wechselrichter-derating-grundlagen.html" hreflang="es" lang="es">ES</a></div></nav>
+</div></header>
+<main id="main">
+
+<section class="page-hero"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><a href="wissen.html">Knowledge</a><span aria-hidden="true">/</span><span aria-current="page">Noise control for inverters, taking …</span></nav><div class="stack" style="max-width:820px"><span class="eyebrow">Inverters</span><h1 class="h1">Noise control for inverters, taking derating into account</h1><p class="lead muted">Thermal and acoustic basics, typical problems and solutions – and the role HSA3 plays.</p><p class="small muted"><time datetime="2026-09-03">3 September 2026</time></p></div></div></section>
+<section class="section"><div class="wrap"><article class="prose">
+<p>Inverters convert energy by rapidly switching power semiconductors (IGBT, MOSFET, increasingly SiC and GaN). This inevitably produces heat and noise. Any acoustic enclosure therefore also changes thermal behaviour.</p>
+<h2>Thermal basics</h2>
+<p>Losses consist of conduction and switching losses plus losses in diodes, capacitors and chokes. In industrial inverters they are typically 1.5–3 % of rated power – for 100 kW that is 1.5–3 kW of heat.</p>
+<p>Heat flows from the chip through the case and heat sink to the surroundings. The critical step is the last one, from heat sink to air – it depends on the airflow, and that is exactly where an enclosure intervenes. Depending on technology, the junction may reach 150–200 °C; in practice it is usually limited to 125–150 °C.</p>
+<p>If a temperature limit is exceeded, the software reduces switching frequency and current (derating); in extreme cases the unit trips. This is a protective mechanism, not a fault – but it costs yield.</p>
+<h2>Acoustic basics</h2>
+<p>Noise comes from magnetostriction in chokes and transformers (100/120 Hz and harmonics), switching-frequency vibration in the kHz range, and fans.</p>
+<p>Porous absorbers such as foam or mineral wool damp broadband from about 500 Hz, but they are also good thermal insulators (λ 0.03–0.04 W/(m·K)). In the cooling air path they block convection. Resonant systems such as the HSA3 metamaterial work through mass-spring resonance, can be tuned narrowband, need far less depth at low frequencies and conduct heat much better.</p>
+<h2>Typical problems caused by noise control</h2>
+<ul>
+<li>Higher flow resistance, less airflow, shifted fan operating point</li>
+<li>Heat build-up when insulation sits in front of cooling fins or vents</li>
+<li>Recirculation of warm air without separation of intake and discharge</li>
+<li>Local hot spots due to changed geometry</li>
+<li>Condensation risk in heavily insulated outdoor housings</li>
+<li>Faster ageing of electrolytic capacitors: roughly half the service life per 10 K more – even below the derating threshold</li>
+</ul>
+<h2>Solutions</h2>
+<ul>
+<li>Separate acoustics and thermal design; no absorbers in the flow cross-section in front of heat sinks</li>
+<li>Splitters with a defined free area instead of full-surface insulation packs</li>
+<li>CFD simulation of flow and temperature before and after enclosing</li>
+<li>Frequency-selective attenuation (transformer hum, switching frequency) instead of broadband oversizing</li>
+<li>Where convection is blocked, use quiet low-speed fans</li>
+<li>Heat sink and internal temperature as a design criterion alongside sound level</li>
+</ul>
+<h2>The role of HSA3</h2>
+<p>HSA3 works as a thin, thermally conductive lining for housing walls or doors outside the cooling air path and replaces thick foam packs there. But it is not thermally neutral per se: mounted directly in front of cooling fins or openings, HSA3 does not solve the problem either. The basic rule – no solid surface in front of the cooling air path – applies to every material.</p>
+<h2>Conclusion</h2>
+<p>Acoustics and thermal behaviour are coupled in enclosures. Resonant metamaterials partly decouple them and allow thinner, precisely tuned designs. What matters is separating acoustically effective surfaces from the cooling air path – verified by simulation and measurement.</p>
+<p class="small muted" style="margin-top:32px">Romolo Vicari, Silent Engineering</p>
+</article></div></section>
+<section class="cta-band"><div class="wrap"><div class="stack" style="flex:1 1 520px;min-width:0"><h2 class="h2" style="font-size:clamp(28px,3vw,36px)">Your unit doesn&#x27;t fit a standard size?</h2><p class="lead">We design every enclosure individually – you usually receive our quote within a few hours.</p></div><div class="btns"><a class="btn btn-white btn-lg" href="kontakt.html">Send project data</a><a class="btn btn-ghost on-dark btn-lg" href="tel:+393494317342">+39 349 431 73 42</a></div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="foot-grid">
+<div><p style="display:flex;align-items:center;gap:12px;margin-bottom:14px"><svg width="44" height="44" viewBox="0 0 48 48" aria-hidden="true"><rect x="3" y="3" width="42" height="42" rx="10" fill="none" stroke="#F5F4F1" stroke-width="3.5"/><path d="M10 24 Q13 9 16 24 Q19 37 22 24 Q24.5 16 27 24 Q29 30 31 24 L38 24" fill="none" stroke="#E5343F" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span style="display:flex;flex-direction:column;font-weight:800;font-size:22px;line-height:.95;letter-spacing:.02em;color:#fff"><span>SILENT</span><span style="color:#E5343F">MODE</span></span></p><p class="small">Acoustic enclosures since 2015 – engineered by Silent Engineering, manufactured and installed with ABSORA in Berlin.</p></div>
+<div><h2>Solutions</h2><ul><li><a href="h-serie.html">Small heat pumps · H series</a></li><li><a href="cm-serie.html">Large heat pumps · CM series</a></li><li><a href="v-serie.html">VRF/VRV · V series</a></li><li><a href="r290.html">R290 systems</a></li><li><a href="bess.html">Inverters &amp; BESS</a></li><li><a href="wall-serie.html">Noise barriers · Wall series</a></li></ul></div>
+<div><h2>Silent Mode</h2><ul>
+<li><a href="../index.html">Our brands</a></li>
+<li><a href="technologie.html">Technology</a></li><li><a href="projekte.html">Projects</a></li>
+<li><a href="wissen.html">Knowledge</a></li><li><a href="ueber-uns.html">About</a></li>
+<li><a href="https://forcotech.com/konfigurator/en/">Configurator (forcotech.com)</a></li><li><a href="https://www.linkedin.com/in/silentmode">LinkedIn</a></li></ul></div>
+<div><h2>Contact</h2><p class="small">Silent Engineering di Romolo Vicari<br>Via Trento 22<br>23875 Osnago (LC), Italy</p>
+<ul style="margin-top:10px"><li><a href="mailto:info@forcotech.com">info@forcotech.com</a></li><li><a href="tel:+393494317342">+39 349 431 73 42</a></li></ul></div>
+</div>
+<div class="foot-bottom"><span>© 2018–2026 Silent Engineering di Romolo Vicari · VAT no. IT03833150133</span>
+<nav aria-label="Legal"><a href="impressum.html">Legal notice</a><a href="datenschutz.html">Privacy</a><a href="kontakt.html">Contact</a></nav></div>
+</div></footer>
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>
