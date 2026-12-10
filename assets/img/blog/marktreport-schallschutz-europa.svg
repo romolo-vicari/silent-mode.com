@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" role="img"><style>
+text{font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;fill:#1D2024}
+.lbl{font-size:24px;font-weight:650}
+.big{font-size:34px;font-weight:800}
+.sm{font-size:19px;fill:#5B6168}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 1.4s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.flow{stroke-dasharray:16 12;animation:flow 1.1s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-28}}
+.rise{animation:rise 2.6s ease-out infinite;opacity:0}
+@keyframes rise{0%{transform:translateY(0);opacity:.85}100%{transform:translateY(-70px);opacity:0}}
+.ring{transform-box:fill-box;transform-origin:center;animation:ring 2.4s ease-out infinite;opacity:0}
+@keyframes ring{0%{transform:scale(.4);opacity:.9}100%{transform:scale(1.5);opacity:0}}
+.blink{animation:blink 1.6s ease-in-out infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.15}}
+.wave{animation:wave 2s ease-out infinite;opacity:0}
+@keyframes wave{0%{opacity:.95;transform:translateX(0)}100%{opacity:0;transform:translateX(70px)}}
+.wavel{animation:wavel 2s ease-out infinite;opacity:0}
+@keyframes wavel{0%{opacity:.95;transform:translateX(0)}100%{opacity:0;transform:translateX(-70px)}}
+.grow{transform-box:fill-box;transform-origin:bottom;animation:grow 4s ease-in-out infinite}
+@keyframes grow{0%,10%{transform:scaleY(.15)}50%,90%{transform:scaleY(1)}100%{transform:scaleY(.15)}}
+.show{animation:show 6s ease-in-out infinite}
+@keyframes show{0%,30%{opacity:0}45%,90%{opacity:1}100%{opacity:0}}
+.hide{animation:hide 6s ease-in-out infinite}
+@keyframes hide{0%,30%{opacity:1}45%,90%{opacity:0}100%{opacity:1}}
+
+.fall{animation:fall 1.6s linear infinite}
+@keyframes fall{0%{transform:translateY(-60px);opacity:0}20%{opacity:1}100%{transform:translateY(60px);opacity:0}}
+.shake{animation:shake .5s ease-in-out infinite alternate}
+@keyframes shake{from{transform:translateX(-2px)}to{transform:translateX(2px)}}
+.packet{stroke-dasharray:10 70;animation:packet 1.8s linear infinite}
+@keyframes packet{to{stroke-dashoffset:-80}}
+.needle{transform-origin:0 0;animation:needle 5s ease-in-out infinite}
+@keyframes needle{0%,15%{transform:rotate(-70deg)}55%,90%{transform:rotate(35deg)}100%{transform:rotate(-70deg)}}
+.swell{transform-box:fill-box;transform-origin:center;animation:swell 6s ease-in-out infinite}
+@keyframes swell{0%,25%{transform:scale(.93)}55%,90%{transform:scale(1)}100%{transform:scale(.93)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.rise,.ring,.wave,.wavel,.fall{opacity:.6}.hide{opacity:0}.show{opacity:1}}
+</style><defs><marker id="ah" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="2.6" markerHeight="2.6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3B7DD8"/></marker><marker id="ahr" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="2.6" markerHeight="2.6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#C1121F"/></marker><marker id="ahk" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="2.6" markerHeight="2.6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1D2024"/></marker><marker id="ahg" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="2.6" markerHeight="2.6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2E8B57"/></marker></defs><rect width="1200" height="680" rx="24" fill="#F4F5F6"/><g transform="translate(40 24)"><rect width="220" height="96" rx="14" fill="#fff" stroke="#D3D7DB"/><rect width="6" height="96" rx="3" fill="#1D2024"/><text x="22" y="48" class="big" style="fill:#1D2024">EU</text><text x="22" y="80" class="sm">+ UK + CH</text></g><g transform="translate(402.7 246.7) scale(0.5556)"><g opacity="1"><polygon points="-311.8,136.0 710.1,726.0 710.1,710.0 -311.8,120.0" fill="#D6D2CA" stroke="#1D2024" stroke-width="1.2" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><polygon points="1021.9,546.0 710.1,726.0 710.1,710.0 1021.9,530.0" fill="#C2BDB3" stroke="#1D2024" stroke-width="1.2" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><polygon points="0.0,-60.0 1021.9,530.0 710.1,710.0 -311.8,120.0" fill="#E9E6E0" stroke="#1D2024" stroke-width="1.2" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></g><g class="grow" style="animation-delay:0.0s"><g opacity="1"><polygon points="-207.8,120.0 -34.6,220.0 -34.6,40.0 -207.8,-60.0" fill="#8A9097" stroke="#1D2024" stroke-width="2.2" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><polygon points="138.6,120.0 -34.6,220.0 -34.6,40.0 138.6,-60.0" fill="#6E747B" stroke="#1D2024" stroke-width="2.2" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><polygon points="-34.6,-160.0 138.6,-60.0 -34.6,40.0 -207.8,-60.0" fill="#B9C0C8" stroke="#1D2024" stroke-width="2.2" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></g></g><g class="grow" style="animation-delay:0.3s"><g opacity="1"><polygon points="121.2,310.0 294.4,410.0 294.4,90.0 121.2,-10.0" fill="#3B7DD8" stroke="#1D2024" stroke-width="2.2" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><polygon points="467.7,310.0 294.4,410.0 294.4,90.0 467.7,-10.0" fill="#2C63B0" stroke="#1D2024" stroke-width="2.2" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><polygon points="294.4,-110.0 467.7,-10.0 294.4,90.0 121.2,-10.0" fill="#6FA0E6" stroke="#1D2024" stroke-width="2.2" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></g></g><g class="grow" style="animation-delay:0.6s"><g opacity="1"><polygon points="450.3,500.0 623.5,600.0 623.5,80.0 450.3,-20.0" fill="#C1121F" stroke="#1D2024" stroke-width="2.2" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><polygon points="796.7,500.0 623.5,600.0 623.5,80.0 796.7,-20.0" fill="#9C0E19" stroke="#1D2024" stroke-width="2.2" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><polygon points="623.5,-120.0 796.7,-20.0 623.5,80.0 450.3,-20.0" fill="#E2434F" stroke="#1D2024" stroke-width="2.2" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></g></g></g><text x="383.5" y="130.0" text-anchor="middle" class="big" style="fill:#8A9097">+3–4 %</text><text x="566.3" y="157.8" text-anchor="middle" class="big" style="fill:#3B7DD8">+6 %</text><text x="749.1" y="152.2" text-anchor="middle" class="big" style="fill:#C1121F">> 15 %</text></svg>
