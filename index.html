@@ -46,6 +46,9 @@ body{background:#F5F4F1}
 .tile:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(20,23,26,.14);color:#14171A}
 .tile:focus-visible{outline:3px solid #14171A;outline-offset:4px}
 .tile>img,.tile .m-visual{display:block;width:100%;height:260px;object-fit:cover}
+.tile-wide{grid-column:1/-1;flex-direction:row}
+.tile-wide>img{width:46%;height:auto;min-height:300px}
+@media (max-width:860px){.tile-wide{flex-direction:column}.tile-wide>img{width:100%;height:260px;min-height:0}}
 .tile-body{padding:28px 30px 30px;display:flex;flex-direction:column;gap:12px;flex-grow:1}
 .tile-k{font-size:12px;font-weight:600;letter-spacing:.14em;color:var(--ck)}
 .tile-name{font-weight:800;font-size:34px;letter-spacing:-.02em;line-height:1}
@@ -106,6 +109,16 @@ body{background:#F5F4F1}
 <p><span lang="de">Jede Marke hat ihren Schwerpunkt. Ein Klick führt Sie direkt zur passenden Website.</span><span lang="en">Each brand has its own focus. One click takes you straight to the right website.</span><span lang="fr">Chaque marque a sa spécialité. Un clic vous mène directement au bon site.</span><span lang="it">Ogni marchio ha il suo ambito. Un clic vi porta direttamente al sito giusto.</span><span lang="es">Cada marca tiene su especialidad. Un clic le lleva directamente a la web adecuada.</span></p>
 </div>
 <div class="m-grid">
+<a class="tile tile-wide" href="https://www.absora.eco" target="_blank" rel="noopener" style="--c:#0F8B8D;--ck:#0B6E70">
+<img src="assets/img/projekte/hsa3-referenz.webp" width="1200" height="750" loading="lazy" alt="Blick von unten in eine Schallhaube mit HSA3-Röhren an Dach und Wänden" data-alt-en="View from below into an enclosure lined with HSA3 tubes on roof and walls" data-alt-fr="Vue de dessous d’un caisson revêtu de tubes HSA3 au plafond et aux parois" data-alt-it="Vista dal basso di una cabina rivestita di tubi HSA3 su tetto e pareti" data-alt-es="Vista desde abajo de un cerramiento revestido con tubos HSA3 en techo y paredes">
+<div class="tile-body">
+<p class="tile-k"><span lang="de">HERSTELLER · PATENTINHABER HSA3</span><span lang="en">MANUFACTURER · HSA3 PATENT HOLDER</span><span lang="fr">FABRICANT · TITULAIRE DU BREVET HSA3</span><span lang="it">PRODUTTORE · TITOLARE DEL BREVETTO HSA3</span><span lang="es">FABRICANTE · TITULAR DE LA PATENTE HSA3</span></p>
+<p class="tile-name" style="letter-spacing:.06em;color:#0B6E70">ABSORA</p>
+<p class="tile-txt"><span lang="de">Das Berliner Unternehmen hinter Silent Mode, ForCoTech und eSilent: Entwicklerin des patentierten Akustik-Metamaterials HSA3, zuständig für Akustik, Fertigung und Montage.</span><span lang="en">The Berlin company behind Silent Mode, ForCoTech and eSilent: developer of the patented acoustic metamaterial HSA3, responsible for acoustics, manufacturing and installation.</span><span lang="fr">L’entreprise berlinoise derrière Silent Mode, ForCoTech et eSilent : développeur du métamatériau acoustique breveté HSA3, en charge de l’acoustique, de la fabrication et du montage.</span><span lang="it">L’azienda berlinese dietro Silent Mode, ForCoTech ed eSilent: sviluppatrice del metamateriale acustico brevettato HSA3, responsabile di acustica, produzione e montaggio.</span><span lang="es">La empresa berlinesa detrás de Silent Mode, ForCoTech y eSilent: desarrolladora del metamaterial acústico patentado HSA3, responsable de la acústica, la fabricación y el montaje.</span></p><p class="tile-note grow"><span lang="de">Mikroperforiertes Metall statt Mineralwolle – faserfrei, nicht brennbar, sortenrein recycelbar.</span><span lang="en">Micro-perforated metal instead of mineral wool – fibre-free, non-combustible, recyclable as a single material.</span><span lang="fr">Du métal microperforé à la place de la laine minérale – sans fibres, incombustible, recyclable en mono-matériau.</span><span lang="it">Metallo microforato al posto della lana minerale – senza fibre, incombustibile, riciclabile come materiale unico.</span><span lang="es">Metal microperforado en lugar de lana mineral: sin fibras, incombustible y reciclable como material único.</span></p>
+<div class="tile-foot"><span>absora.eco</span><span class="go" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 18 18"><path d="M3 9 H14 M9.5 4.5 L14 9 L9.5 13.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+</div>
+</a>
+
 
 <a class="tile" id="tile-sm" href="de/index.html" style="--c:#C1121F;--ck:#A50F1A">
 <img src="assets/img/marken/silent-mode.webp" width="1178" height="733" loading="lazy" alt="Große Schallhaube auf einem Flachdach vor Bürogebäuden" data-alt-en="Large noise enclosure on a flat roof in front of office buildings" data-alt-fr="Grand caisson acoustique sur un toit plat devant des immeubles de bureaux" data-alt-it="Grande cabina insonorizzante su un tetto piano davanti a edifici per uffici" data-alt-es="Gran cerramiento acústico en una cubierta plana frente a edificios de oficinas">
