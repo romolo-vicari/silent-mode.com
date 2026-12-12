@@ -287,3 +287,18 @@ h1,h2,h3{font-weight:800}
   .it-head,.it-fazit{padding-left:22px;padding-right:22px}
   .it-fazit{flex-direction:column;gap:6px}
 }
+/* Download-Band Leitfaden Rechenzentren */
+.guide-band{background:var(--red);color:#fff}
+.guide-band .gb{display:flex;flex-wrap:wrap;align-items:center;gap:36px;padding-top:44px;padding-bottom:44px}
+.guide-band .gb-cover{flex:0 0 auto;width:170px;display:block;transform:rotate(-2deg);box-shadow:0 14px 34px rgba(0,0,0,.35);border-radius:6px}
+.guide-band .gb-cover img{width:100%;height:auto;display:block;border-radius:6px}
+.guide-band .gb-txt{flex:1 1 420px;min-width:0}
+.guide-band .gb-eyebrow{margin:0;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#ffd9dc}
+.guide-band h2{color:#fff;margin:8px 0 10px;font-size:clamp(26px,2.8vw,34px)}
+.guide-band .gb-p{color:#fde6e8;margin:0 0 18px;max-width:70ch}
+.guide-band .btn-dl{display:inline-flex;align-items:center;gap:10px;background:#fff;color:var(--ink);font-weight:700;font-size:18px;padding:15px 26px;border-radius:10px;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.guide-band .btn-dl:hover{background:#fdecee}
+.guide-band .gb-btn{margin:0}
+.guide-band .gb-meta,.guide-band .gb-alt{margin:8px 0 0;font-size:14px;color:#ffd9dc}
+.guide-band .gb-alt a{color:#fff}
+@media (max-width:640px){.guide-band .gb-cover{width:130px}.guide-band .btn-dl{width:100%;justify-content:center}}
