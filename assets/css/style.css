@@ -302,3 +302,18 @@ h1,h2,h3{font-weight:800}
 .guide-band .gb-meta,.guide-band .gb-alt{margin:8px 0 0;font-size:14px;color:#ffd9dc}
 .guide-band .gb-alt a{color:#fff}
 @media (max-width:640px){.guide-band .gb-cover{width:130px}.guide-band .btn-dl{width:100%;justify-content:center}}
+
+/* Schallschutz-App (Hinweis auf www.forcotech.com) */
+.app-band{background:var(--ink);color:#fff}
+.app-band .ab-w{display:flex;flex-wrap:wrap;align-items:center;gap:40px;padding-top:48px;padding-bottom:48px}
+.app-band .ab-shot{flex:1 1 380px;max-width:520px;display:block;border-radius:12px;overflow:hidden;box-shadow:0 14px 34px rgba(0,0,0,.4)}
+.app-band .ab-shot img{display:block;width:100%;height:auto}
+.app-band .ab-txt{flex:1 1 420px;min-width:0}
+.app-band .ab-eyebrow{margin:0;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--red-soft)}
+.app-band h2{color:#fff;margin:8px 0 10px;font-size:clamp(26px,2.8vw,34px)}
+.app-band .ab-p{color:#d5d8dc;margin:0 0 20px;max-width:70ch}
+.app-band .ab-btn{margin:0}
+.app-band .btn-app{display:inline-flex;align-items:center;gap:10px;background:var(--red);color:#fff;font-weight:700;font-size:18px;padding:15px 26px;border-radius:10px;text-decoration:none}
+.app-band .btn-app:hover{background:var(--red-dark)}
+.app-band .ab-meta{margin:10px 0 0;font-size:14px;color:#a9aeb4}
+@media (max-width:640px){.app-band .btn-app{width:100%;justify-content:center}}
