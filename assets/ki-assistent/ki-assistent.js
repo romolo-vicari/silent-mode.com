@@ -306,7 +306,7 @@ async function startConv(mode) {
     agentId: CFG.agentId,
     textOnly: mode === 'text',
     overrides,
-    dynamicVariables: { persona, persona_name: P.fullName, marke: BRAND, website: CFG.site, sprache: LANG_NAME[lang] },
+    dynamicVariables: { persona, persona_name: P.fullName, marke: BRAND, modus: mode === 'voice' ? 'sprache' : 'text', website: CFG.site, sprache: LANG_NAME[lang] },
     onMessage: ({ message, source }) => {
       if (!message) return;
       if (mode === 'voice' && source !== 'user' && message.trim() === P.hi) return; // Begrüßung steht schon im Verlauf
