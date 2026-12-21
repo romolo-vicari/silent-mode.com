@@ -71,3 +71,18 @@
     });
   });
 })();
+
+/* KI-Assistent (Bereiche Technik und Projektberatung, Text und Sprache über ElevenLabs).
+   Lädt /assets/ki-assistent/ki-assistent.js; die ElevenLabs-Bibliothek wird erst beim ersten Gespräch nachgeladen. */
+(function () {
+  if (document.querySelector('script[data-ki-assistent]')) return;
+  var s = document.createElement('script');
+  s.type = 'module';
+  s.src = '/assets/ki-assistent/ki-assistent.js';
+  s.setAttribute('data-ki-assistent', '');
+  s.setAttribute('data-agent-id', 'agent_2201macyjpycepjtvwxzcmw0hm0h');
+  s.setAttribute('data-voice-beratung', 'QT6va3HQK8j63EC2r9cw');
+  s.setAttribute('data-site', 'silent-mode.com');
+  s.setAttribute('data-accent', '#C1121F');
+  document.body.appendChild(s);
+})();
