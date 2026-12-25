@@ -1,0 +1,23 @@
+/* Tool-Leiste – erzeugt von tools/toolleiste.py, nicht von Hand ändern */
+.tb{container-type:inline-size;position:relative;z-index:60;background:#2E353C;color:#C9CDD2;border-bottom:1px solid #5B6168;font:500 14px/1.3 Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+.tb *{box-sizing:border-box}
+.tb-in{max-width:1280px;margin:0 auto;padding:0 24px;display:flex;align-items:center;gap:4px;min-height:38px}
+.tb-r{margin-left:auto}
+.tb+.brandbar,.tb~.brandbar{display:none}
+.tb-l{margin-right:14px;color:#B8BEC4}
+.tb a{color:#F5F4F1;text-decoration:none;padding:10px 12px;border-radius:4px}
+.tb a:hover{background:#4A525A;color:#fff}
+.tb a[aria-current]{background:#F5F4F1;color:#14171A;padding-block:5px}
+.tb a:focus-visible,.tb summary:focus-visible{outline:3px solid #fff;outline-offset:-3px}
+.tb details{display:none}
+@container (max-width:1000px){
+.tb-in{display:none}
+.tb details{display:block}
+.tb summary{min-height:44px;padding:0 20px;display:flex;align-items:center;justify-content:space-between;color:#F5F4F1;cursor:pointer;list-style:none}
+.tb summary::-webkit-details-marker{display:none}
+.tb summary::after{content:"";width:8px;height:8px;border:solid;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}
+.tb details[open] summary::after{transform:translateY(2px) rotate(225deg)}
+.tb-m{position:absolute;left:0;right:0;top:100%;background:#2E353C;padding:4px 8px 12px;box-shadow:0 14px 24px rgba(0,0,0,.3)}
+.tb-m a{display:flex;align-items:center;min-height:48px;font-size:16px}
+}
+@media print{.tb{display:none}}
