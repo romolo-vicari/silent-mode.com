@@ -128,7 +128,7 @@ function avatarSvg(who, size) {
 /* ---------- Demo-Antworten (nur ohne Agent-ID) ---------- */
 const DEMO_ANSWERS = [
   [/db|dezibel|leiser|dämm|daemm|lärm|laerm/i, 'Je nach Ausführung typisch −15 bis −20 dB(A), bei der H-Serie laut Website bis −25 dB(A). Ob das für Ihren Grenzwert reicht, rechnen wir für Ihr Projekt aus – Gerät, Abstand und Zielwert genügen für eine erste Einschätzung.'],
-  [/r290|propan|kältemittel|kaeltemittel/i, 'Ja, auch R290-Anlagen hausen wir ein: Hauben ohne Boden und mit Durchströmöffnungen verhindern, dass sich bei einem Leck Propan sammelt. Das ATEX-Konzept der Anlage bleibt Sache von Hersteller bzw. Betreiber.'],
+  [/r290|propan|kältemittel|kaeltemittel/i, 'Ja, auch R290-Anlagen hausen wir ein: Hauben ohne Boden und mit Durchströmöffnungen wirken bei einem Leck einer Ansammlung von Propan entgegen. Das ATEX-Konzept der Anlage bleibt Sache von Hersteller bzw. Betreiber.'],
   [/liefer|wann|dauer/i, 'Sonderanfertigungen meist 40–60 Tage ab Bestellung. Das Angebot kommt in der Regel innerhalb weniger Stunden, bei komplexen Projekten in 2–3 Tagen.'],
   [/preis|kost|€|euro|budget/i, 'Preise nenne ich als KI nicht. Für Standardprodukte zeigt das Planungstool Listen- bzw. Festpreise, alles andere bieten wir projektbezogen an: https://www.forcotech.com/konfigurator/'],
   [/wartung|service|zugang|tür|tuer/i, 'Es gibt keine Türen mit Schlössern – alle Paneele lassen sich ausbauen. So bleibt jede Seite für Service und Wartung zugänglich.'],
