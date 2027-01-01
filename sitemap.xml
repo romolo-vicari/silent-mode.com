@@ -241,7 +241,46 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://silent-mode.com/es/glykol-rueckkuehler-410000.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://silent-mode.com/"/>
   </url>
-  <url><loc>https://silent-mode.com/de/h-serie-standard.html</loc></url>
+  <url><loc>https://silent-mode.com/de/h-serie-standard.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://silent-mode.com/de/h-serie-standard.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://silent-mode.com/en/h-serie-standard.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://silent-mode.com/fr/h-serie-standard.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://silent-mode.com/it/h-serie-standard.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://silent-mode.com/es/h-serie-standard.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://silent-mode.com/"/>
+  </url>
+  <url><loc>https://silent-mode.com/en/h-serie-standard.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://silent-mode.com/de/h-serie-standard.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://silent-mode.com/en/h-serie-standard.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://silent-mode.com/fr/h-serie-standard.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://silent-mode.com/it/h-serie-standard.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://silent-mode.com/es/h-serie-standard.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://silent-mode.com/"/>
+  </url>
+  <url><loc>https://silent-mode.com/fr/h-serie-standard.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://silent-mode.com/de/h-serie-standard.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://silent-mode.com/en/h-serie-standard.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://silent-mode.com/fr/h-serie-standard.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://silent-mode.com/it/h-serie-standard.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://silent-mode.com/es/h-serie-standard.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://silent-mode.com/"/>
+  </url>
+  <url><loc>https://silent-mode.com/it/h-serie-standard.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://silent-mode.com/de/h-serie-standard.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://silent-mode.com/en/h-serie-standard.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://silent-mode.com/fr/h-serie-standard.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://silent-mode.com/it/h-serie-standard.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://silent-mode.com/es/h-serie-standard.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://silent-mode.com/"/>
+  </url>
+  <url><loc>https://silent-mode.com/es/h-serie-standard.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://silent-mode.com/de/h-serie-standard.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://silent-mode.com/en/h-serie-standard.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://silent-mode.com/fr/h-serie-standard.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://silent-mode.com/it/h-serie-standard.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://silent-mode.com/es/h-serie-standard.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://silent-mode.com/"/>
+  </url>
   <url><loc>https://silent-mode.com/de/h-serie.html</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://silent-mode.com/de/h-serie.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://silent-mode.com/en/h-serie.html"/>
